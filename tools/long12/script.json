@@ -1,0 +1,177 @@
+{
+ "title": "Every Airport Sign and Light, Explained",
+ "chapters": [
+  {
+   "key": "intro",
+   "name": "Intro",
+   "year": null,
+   "card": null,
+   "sentences": [
+    "An airport at night looks like a sea of colored lights. White, red, green, blue, yellow.",
+    "And by day, the ground is covered with paint. Stripes, numbers, arrows and signs.",
+    "None of it is decoration. Every color and every line has a meaning, and pilots must know them all.",
+    "A wrong turn on the ground can put a plane onto a runway where another jet is landing.",
+    "So in this video, we will decode the airport, one sign and one light at a time.",
+    "Most of the rules here come from the US Federal Aviation Administration, the FAA. Many airports around the world use very similar systems.",
+    "By the end, you will be able to read an airport like a pilot."
+   ]
+  },
+  {
+   "key": "colors",
+   "name": "The Color Code",
+   "year": "WHITE",
+   "card": "THE COLOR CODE",
+   "sentences": [
+    "Let's start with the paint on the ground. There is one simple rule.",
+    "Markings on a runway are white.",
+    "Markings on taxiways are yellow. Taxiways are the roads that planes use to drive between the runway and the gate.",
+    "Holding position markings are also yellow, even when they are painted on a runway.",
+    "So if a pilot looks down and sees white paint, they know they are on a runway.",
+    "If they see yellow, they are on a taxiway, or close to a place where they must stop.",
+    "Many taxiways also have a yellow centerline, a single line down the middle, for the nose wheel to follow.",
+    "Near a runway, that centerline can get extra dashed yellow lines on each side. It is an early warning: a runway is coming."
+   ]
+  },
+  {
+   "key": "red",
+   "name": "Stop Signs",
+   "year": "RED",
+   "card": "STOP SIGNS",
+   "sentences": [
+    "Now the signs. The most important ones are red.",
+    "Red signs with white letters are called mandatory instruction signs. They work like stop signs.",
+    "They mark the entrance to a runway, special protected areas, and places where planes must not go at all.",
+    "It shows the runway numbers, so the pilot knows exactly which runway is in front of them.",
+    "At a busy airport with a control tower, a plane must stop at this sign and wait for permission to cross or enter.",
+    "On the ground next to it, there is a special marking: four yellow lines across the taxiway. Two are solid, and two are dashed.",
+    "The rule is easy to remember. The solid lines are always on the side where the plane must stop.",
+    "So when you come from the solid side, you stop. When you come from the dashed side, you are leaving the runway, and you can cross.",
+    "There is also a red no entry sign. It marks paved areas where planes may never go."
+   ]
+  },
+  {
+   "key": "black",
+   "name": "You Are Here",
+   "year": "BLACK",
+   "card": "YOU ARE HERE",
+   "sentences": [
+    "The next sign is black, with yellow letters and a yellow border.",
+    "This is a location sign. It tells the pilot which taxiway or runway they are on right now. Think of it as a you are here dot.",
+    "Taxiways are named with letters, like A, B or C. So a black sign that says B means: you are on taxiway Bravo.",
+    "Right beside it, you will often see yellow signs with black letters and arrows. These are direction signs.",
+    "They show the taxiways that cross ahead, and which way to turn for each one.",
+    "Other yellow signs point the way to a destination, like a runway, the cargo area, or the terminal.",
+    "And some yellow signs simply give information, such as a radio frequency or a noise rule.",
+    "So the colors tell the story. Red means stop. Black means where you are. Yellow means where you can go."
+   ]
+  },
+  {
+   "key": "numbers",
+   "name": "Runway Numbers",
+   "year": "27",
+   "card": "RUNWAY NUMBERS",
+   "sentences": [
+    "Now let's step onto the runway itself. At each end, there is a giant white number.",
+    "That number comes from the runway's magnetic compass direction, divided by ten and rounded.",
+    "A runway that points two hundred and seventy degrees, toward the west, is runway twenty-seven.",
+    "Its other end points the opposite way, ninety degrees, so it is runway nine.",
+    "When an airport has parallel runways, letters are added. L for left, C for center, and R for right.",
+    "Before the number, there is a row of wide white stripes. This is the threshold, where the runway begins.",
+    "The number of stripes can even tell you how wide the runway is.",
+    "Four stripes mean sixty feet wide. Eight mean one hundred feet. Twelve mean one hundred and fifty feet, and sixteen mean two hundred feet."
+   ]
+  },
+  {
+   "key": "aim",
+   "name": "Aiming Point",
+   "year": "1,000 FT",
+   "card": "AIMING POINT",
+   "sentences": [
+    "Further down the runway, there are two very big white rectangles, one on each side of the centerline.",
+    "This is the aiming point. It sits about one thousand feet from the threshold. It is where pilots aim to touch down.",
+    "Around it, there are smaller white bars in groups of three, two and one.",
+    "These are touchdown zone markings. They mark the distance in steps of five hundred feet, so pilots can judge how much runway they have used.",
+    "And at the side of some runways, there are black signs with a single white number.",
+    "These are runway distance remaining signs. The number shows how many thousand feet of runway are left.",
+    "A sign that says four means about four thousand feet to go. The last sign is at least nine hundred and fifty feet from the end.",
+    "When a pilot must decide whether to stop or keep going, these signs are a quick way to check."
+   ]
+  },
+  {
+   "key": "approach",
+   "name": "Approach Lights",
+   "year": "3,000 FT",
+   "card": "APPROACH LIGHTS",
+   "sentences": [
+    "Now the sun goes down, and the lights take over. The first lights a pilot sees often start before the runway.",
+    "These are approach lights. They reach out from the runway into the approach area.",
+    "For runways with precise instrument landings, they stretch about two thousand four hundred to three thousand feet.",
+    "For simpler runways, they are shorter, about fourteen hundred to fifteen hundred feet.",
+    "In bad weather, pilots fly on instruments. The approach lights help them switch from instruments to their own eyes for the landing.",
+    "Some systems add sequenced flashing lights. They flash one after another, so they look like a ball of light racing toward the runway, twice every second.",
+    "It leads the pilot's eye straight to the runway."
+   ]
+  },
+  {
+   "key": "papi",
+   "name": "Four Lights",
+   "year": "PAPI",
+   "card": "FOUR LIGHTS",
+   "sentences": [
+    "Next to the runway, usually on the left side, there is a short row of lights. Often there are four.",
+    "This is the PAPI, the precision approach path indicator. It tells pilots if they are too high or too low.",
+    "Each light shows white from above and red from below. And each one is aimed at a slightly different angle.",
+    "On the correct glide path, normally about three degrees, the pilot sees two white lights and two red ones.",
+    "Three or four white lights mean the plane is too high.",
+    "Three or four red lights mean the plane is too low.",
+    "Pilots learn a dark little rhyme. White, white, high as a kite. Red, white, you're all right. Red, red, you're dead.",
+    "The FAA says these lights can be seen from about five miles away in daylight, and up to twenty miles at night."
+   ]
+  },
+  {
+   "key": "runway",
+   "name": "Runway Lights",
+   "year": "WHITE · RED",
+   "card": "RUNWAY LIGHTS",
+   "sentences": [
+    "Now the runway itself lights up. Along both edges run the runway edge lights. They are white.",
+    "On instrument runways, the edge lights in the last two thousand feet can turn yellow. That warns the pilot: the end is getting close.",
+    "Big runways also have lights set into the middle of the pavement, every fifty feet. These are centerline lights.",
+    "They are white for most of the runway. In the last three thousand feet, red lights start to appear between the white ones.",
+    "At the very end, they are all red. So the more red you see, the less runway you have left.",
+    "At the start of the runway, a line of green threshold lights says: the runway begins here.",
+    "At the far end, the end lights shine red toward the plane. Red means: stop, this is the end.",
+    "Some runways also have rows of bright white lights in the touchdown zone, to help pilots land in poor visibility."
+   ]
+  },
+  {
+   "key": "taxi",
+   "name": "Taxiways and the Beacon",
+   "year": "BLUE",
+   "card": "TAXIWAYS AND THE BEACON",
+   "sentences": [
+    "Once the plane leaves the runway, the colors change.",
+    "Taxiway edge lights are blue. So if you see blue lights, you are looking at a taxiway, not a runway.",
+    "Many taxiways also have green centerline lights for the plane to follow.",
+    "At some runway entrances, there are pairs of flashing lights on each side of the taxiway, called runway guard lights. They say: careful, a runway is right ahead.",
+    "And high above the airport, often on top of a tower, there is a rotating beacon.",
+    "At a lighted land airport, it flashes white and green. Military airfields add two quick white flashes between the green ones.",
+    "US rules say airport beacons flash between twenty-four and thirty times a minute.",
+    "If the beacon is on during the day at some airports, it can mean bad weather: low clouds or poor visibility."
+   ]
+  },
+  {
+   "key": "outro",
+   "name": "Outro",
+   "year": null,
+   "card": null,
+   "sentences": [
+    "So now you can read the airport. White for runways. Yellow for taxiways. Red for stop. Black for where you are.",
+    "At night, white and red guide the landing, and blue and green guide the taxi.",
+    "It is a whole language of paint and light, and it works in almost every airport you will ever see.",
+    "Next time you look out of the window, see how many of these you can spot.",
+    "If you liked this, subscribe to Daily Why for a new plane question every day. Thanks for watching."
+   ]
+  }
+ ]
+}
